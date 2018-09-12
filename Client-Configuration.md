@@ -2,39 +2,63 @@
 
 All the options within the config file can be either directly edited, or done via the WebUI which is enabled by default.
 
-Let's quickly go over e
+Let's quickly go over the config file.
 
 ### Client
 * `ClientSideFiltering` 
-    * `boolean` (Default False)
+    * `boolean` *(Default False)*
     * if enabled, the client will only send data that's filtered, else, sends all the data and the server filters this out. If enabled, the LogSee client will utilize more resources. Filters can be configured in the config file or the web interface
 
 * `ScanFrequency`
-    * `Int` (Default 10)
+    * `Int` *(Default 10)*
     * How often the scan loop runs its check on files in milliseconds, 0 = off
 
-LogSee Server = Central LogSee Server IP
-LogSee Server Port = Central LogSee Server Stream Port
+* `LogSee Server`
+    * `String` *(Default `0.0.0.0`)*
+    * The URL in which the central LogSee server is running on.
+
+* `LogSee Port`
+    * `String` *(Default `1339`)*
+    * The Port in which the central LogSee server is running on.
+
 LogSee Server Username = Username to auth to the streamer
 LogSee Server Password = md5 hash of credentials for streamer auth
 
 
-[Webui]
-Enable = True - this enables the web interface for configuration of the LogSee client. Set to False to disable
-Port = 1337 - This is the port the web interface runs on.
-IP = 0.0.0.0 - This is the IP that the client web interface listens on, if set to 0.0.0.0 it will listen on all available, else set something like 127.0.0.1 for loopback
+### WebUI
+* `Enable`
+    * `Boolean` *(Default `false`)*
+    * Setting this to `true` will have the client run it's own web interface in which you can edit configuration settings and view more detail about the client.
 
-[PathsToScan]
-This is an array of the files that the logsee client will scan.
-an example is:
+* `Port`
+    * `Int` *(Default `1338`)*
+    * The port in which the client WebUI will run on. Requires `WebUI.Enabled` to be `true`
 
-{
-    "Name": "Family Photos",
-    "Location": "C:\\Users\\Popzi\\Documents\\GitHub\\LogSee\\out.txt",
-    "ScanDirectory": true
-},
+* `IP`
+    * `String` *(Default `0.0.0.0`)*
+    * The IP in which the client WebUI will run on
 
-Name is an identifier that you can set to anything you like
-Location is the path to the file or folder on disk
-ScanDirectory = True - This should be set to true to pick up all .log files in the directory. 
-This means instead of specifying the specific files you want, you can specify the directory and it will recursivley parse all .log files in there. It will ignore anything with a name such as .log.1 or .log.tz, this should be set to false if specifying an individual file
+
+
+### PathsToScan
+This is an array, or list, of file paths that the LogSee client will scan.
+
+Below is an example.
+
+You may see this and ask yourself "Why are they using an array of dicts when the dict only has 1 item?" to which we'll reply with "Future Plans"
+``` json
+[
+    {
+        "Location": "C:\\Users\\Popzi\\Documents\\GitHub\\LogSee\\out.txt"
+    },
+    {
+        "Location": "C:\\Users\\Popzi\\Documents\\LogFiles\\"
+    }
+]
+```
+
+*Do note that the backslashes (`\`) in the path must be escaped (`\\`), alternitavly you can use forward slashes.*
+
+You can see that in the first example, a file has been specified. LogSee will see this and pull through that file.
+
+On the second entry in the array, you can see a directory was specified. LogSee will also see this and grab every .log  file within that directory. Do note that it will ignore .log.* files.
