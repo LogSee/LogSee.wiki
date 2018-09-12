@@ -1,13 +1,18 @@
-This is a document that explains the LogSee client config.json file
+**This is a document that explains the LogSee client config.json file**
 
-Any configuration in this file can be edited via the LogSee client web interface, however some people may not wish to run the web interface and configure via this file.
+All the options within the config file can be either directly edited, or done via the WebUI which is enabled by default.
 
-This document will show the default settings and their meanings
+Let's quickly go over e
 
-[Client]
-ClientSideFiltering= False -  if enabled, client will only send data that's filtered, else, sends all the data and the server filters this out. If enabled, the LogSee client will utilize more resources. Filters can be configured in the config file or the web interface
+### Client
+* `ClientSideFiltering` 
+    * `boolean` (Default False)
+    * if enabled, the client will only send data that's filtered, else, sends all the data and the server filters this out. If enabled, the LogSee client will utilize more resources. Filters can be configured in the config file or the web interface
 
-ScanFrequency = 10 -  how often the scan loop runs its check on files in milliseconds, 0 = off
+* `ScanFrequency`
+    * `Int` (Default 10)
+    * How often the scan loop runs its check on files in milliseconds, 0 = off
+
 LogSee Server = Central LogSee Server IP
 LogSee Server Port = Central LogSee Server Stream Port
 LogSee Server Username = Username to auth to the streamer
