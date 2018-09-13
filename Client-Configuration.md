@@ -24,6 +24,7 @@ Let's quickly go over the config file.
 LogSee Server Username = Username to auth to the streamer
 LogSee Server Password = md5 hash of credentials for streamer auth
 
+* `PingInterval` = the amount of time the client sends a "I'm still here!" message to the central server to let LogSee know it is still alive
 
 ### WebUI
 * `Enable`
