@@ -37,6 +37,11 @@
 
 `FromAddress`, email address the emails come from, ie Logsee@LogSee.io
 
+## Notifications
+
+### Simplepush
+`Enabled` = True/False - Enables the simplepush sender for android alerts
+`Key` = XXXX - Enter your simplepush api key here
 
 ***
 
