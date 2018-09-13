@@ -5,6 +5,8 @@
 
 `SQL_Port` - default is `3306`, set this to your sql server port
 
+`SQL_DB` - database for LogSee
+
 `SQL_User` - default is `admin`, set this to a user that has access to your SQL Server
 
 `SQL_Pass` - default is `admin`, set this to your sql users password
