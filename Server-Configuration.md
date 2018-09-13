@@ -1,4 +1,4 @@
-#Config.js Settings
+# Config.js Settings
 
 ## Server
 `SQL_Host` - default is `0.0.0.0`, set this to your sql server IP address
