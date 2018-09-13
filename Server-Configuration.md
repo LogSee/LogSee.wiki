@@ -41,6 +41,7 @@
 
 ### Simplepush
 `Enabled` = True/False - Enables the simplepush sender for android alerts
+
 `Key` = XXXX - Enter your simplepush api key here
 
 ***
