@@ -8,7 +8,7 @@ $ npm install body-parser
 $ npm install sequelize
 $ npm install mysql2
 $ npm install request
-$ npm install mysql    (Optional if you intent to re-create sequelize models with autogenModels.js)
+$ npm install mysql    (Optional if you intent to re-create sequelize models)
 ```
 
 3. Run the client or server
