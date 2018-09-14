@@ -13,8 +13,8 @@ $ npm install mysql    (Optional if you intent to re-create sequelize models)
 
 3. Run the client or server
 
-    `node /LogSee/Client/runClient.js` for the client,
+    `$ node /LogSee/Client/runClient.js` for the client,
 
-    `node /LogSee/Server/runServer.js` for the server.
+    `$ node /LogSee/Server/runServer.js` for the server.
 
 Be sure to edit the `/LogSee/Client/config.json` and `/LogSee/Server/config.json` with appropiate values.
