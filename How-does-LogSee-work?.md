@@ -27,4 +27,4 @@ Every hour a poll job will run on the database to purge any records that are old
 ## Flow chart
 
 if all this wall of text is a little too much for you to handle, I drew a pretty little flow chart of the data flow for you
-![FlowChart](https://i.imgur.com/oiVigAj.png)
+![FlowChart](https://i.imgur.com/X1UPoBU.png)
