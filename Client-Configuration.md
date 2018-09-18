@@ -2,7 +2,7 @@
 
 All the options within the config file can be either directly edited, or done via the WebUI which is enabled by default.
 
-Let's quickly go over the config file.
+Let's quickly go over the config file
 
 ### Client
 * `ClientSideFiltering` 
@@ -63,3 +63,4 @@ You may see this and ask yourself "Why are they using an array of dicts when the
 You can see that in the first example, a file has been specified. LogSee will see this and pull through that file.
 
 On the second entry in the array, you can see a directory was specified. LogSee will also see this and grab every .log  file within that directory. Do note that it will ignore .log.* files.
+Test
