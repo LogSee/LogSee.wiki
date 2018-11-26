@@ -1,15 +1,6 @@
 1) Install Node
 
-2) Install the below dependencies
-
-```
-$ npm install express
-$ npm install body-parser
-$ npm install sequelize
-$ npm install mysql2
-$ npm install request
-$ npm install mysql    (Optional if you intend to re-create sequelize models)
-```
+2) cd to the client or server dir and `npm install .` to launch the package.json which'll take care of installing everything for you
 
 3. Run the client or server
 
