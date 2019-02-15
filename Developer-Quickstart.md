@@ -6,7 +6,8 @@
     `$ node /LogSee/Server/runServer.js` for the server.  
 
 Be sure to edit the `/LogSee/Client/config.json` and `/LogSee/Server/config.json` with appropiate values.
-
+# Trello 
+[Can be found here](https://trello.com/b/MtJ7ZZHY/logsee)
 # VSCode Users
 File > Preferences > Settings > Search for `Indent`  
 `Editor: Insert Spaces = Disabled`  
